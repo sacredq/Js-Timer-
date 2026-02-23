@@ -1,0 +1,74 @@
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body{
+    width: 100%; height: 100vh; 
+    background: linear-gradient(-135deg, rgb(39, 28, 243), #ec2f12);
+    display: flex; align-items: center;
+    justify-content: center; color: #fff;
+}
+
+.timer-box{
+    background-color: rgba(255, 255, 255, 0.20);
+    border-radius: 2em; padding: 3em 3em;
+}
+
+.Logo{
+    margin-bottom: 2rem; border-bottom: 1px solid #fff;
+}
+
+h1{
+    font-size: 1.5em; font-weight: 600; text-align: center;
+    padding-bottom: 0.5rem;
+}
+
+.timer-info{
+    display: flex; flex-direction: row; 
+    justify-content: center;
+}
+
+form{
+    display: flex; flex-direction: row;
+    justify-content: center;
+}
+
+.time-value{
+    gap: 6px; display: flex; flex-direction: column;
+    align-items: center;
+}
+
+.time{
+    display: flex; flex-direction: column; gap: 8px;
+}
+
+input{
+    background: transparent; border: none; outline: none;
+    color: #fff; text-align: center;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number]{
+    -moz-appearance: textfield;
+}
+
+.buttons{
+    display: flex; flex-direction: row;
+    justify-content: center; gap: 1.5em;
+    padding-top: 1.5em;
+}
+
+button{
+    background: rgb(0, 110, 255); color: #fff; 
+    border-radius: 6px; padding: 9px 18px;
+    border: none; outline: none; font-weight: 600;
+    cursor: pointer;
+}
+

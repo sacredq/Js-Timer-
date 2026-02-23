@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Timer Js</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class = "timer-box">
+            <div class = "Logo">
+                <h1>Online Timer</h1>
+            </div>
+
+            <div class = "timer-info">
+                <form>
+                    <div class = "time-value">
+                        <label for = "hours">Hours</label>
+                        <div class = "input-field">
+                            <input type="number" id = "hours" value = "00" min = "0" required inputmode="numeric">
+                            
+                        </div>
+                    </div>
+
+                    <div class = "time-value">
+                        <label for = "min">Minutes</label>
+                        <div class = "input-field">
+                            <input type="number" id = "min" value = "00">
+                        </div>
+                    </div>
+
+                    <div class = "time-value">
+                        <label for="sec">Seconds</label>
+                        <div class = "input-field">
+                            <input type="number" id = "sec" value = "00">
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class = "buttons">
+                <button id = "start">Start</button>
+                <button id = "stop">Stop</button>
+                <button id = "reset">Reset</button>
+            </div>
+        </div>
+        <script src = "main.js"></script>
+    </body>
+</html>
